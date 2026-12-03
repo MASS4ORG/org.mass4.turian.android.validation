@@ -4,7 +4,7 @@ License and version pin shared by `org.mass4.turian.android.validation.arm64` an
 
 ## Screenshots
 
-![Build Profiles panel in Studio with an Android Client profile and a ready Android toolchain](Brick~/Presentation/screenshot-1.png)
+![Build Profiles panel in Studio with an Android Client profile and a ready Android toolchain](Presentation~/screenshot-1.png)
 
 Turian packages the layer only into Android development builds, and export rejects a non-development APK that contains it. To use it, also set `ValidationLayers` in Graphics Settings; reports appear in `adb logcat -s Turian`.
 
