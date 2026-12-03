@@ -8,6 +8,12 @@
   "clientOnly": true,
   "categories": ["turian:platform"],
   "keywords": ["android", "vulkan", "validation"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Android Platform: Export Turian games as Android apps" },
+      { "path": "screenshot-1.png", "caption": "Build Profiles panel in Studio with an Android Client profile and a ready Android toolchain" }
+    ]
+  },
   "exclude": [
     "Brick~/Tools",
     ".github",
