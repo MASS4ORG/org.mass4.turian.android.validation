@@ -1,6 +1,6 @@
 {
   "id": "org.mass4.turian.android.validation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Android Vulkan Validation (common)",
   "description": "License and version pin shared by the per-architecture Khronos Vulkan validation layer bricks.",
   "author": "MASS4",
